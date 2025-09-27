@@ -1,0 +1,31 @@
+Consigna
+Parte 1: El torneo
+
+En el imponente Coliseo de Hierro, los guerreros más temidos del reino se reúnen para un torneo sin piedad. De este sangriento enfrentamiento surgirá el título de Campeón Eterno, o la arena quedará sembrada de cadáveres si ninguno sobrevive.
+
+Reglas del Coliseo
+Siempre se eligen a los dos guerreros con mayor fuerza para combatir.
+Tras el choque de espadas, el más fuerte vence, pero queda debilitado, conservando solo la diferencia de fuerzas con respecto a su rival.
+Si ambos poseen la misma fuerza, mueren en el acto, dejando la arena manchada de sangre.
+El torneo continúa hasta que sólo quede un guerrero en pie… o ninguno.
+
+Ejemplo de Torneo
+
+Guerreros iniciales:
+Ragnar (7)
+Kael (4)
+Darius (9)
+Ordan (3)
+
+Desarrollo del torneo:
+Darius (9) vs Ragnar (7) → Gana Darius, pero queda con fuerza 2.
+Ordan (3) vs Kael (4) → Gana Kael, pero queda con fuerza 1.
+Kael (1) vs Darius (2) → Gana Darius, pero queda con fuerza 1.
+
+Resultado final:
+El Guerrero Campeón es Darius, con fuerza 1.
+
+Parte 2: Torneo por Equipos
+Ahora los torneos quieren jugarse con equipos, por lo que dos personas del mismo equipo no pueden pelear entre sí por más que sean los dos más fuertes del coliseo.
+Los combates, de todos modos, siguen siendo de un luchador contra otro luchador, pero si los dos más fuertes pertenecen al mismo equipo, no lucharán entre sí.
+El torneo continúa hasta que sólo quede un equipo en pie, con uno o más gladiadores.
